@@ -14,3 +14,7 @@ close resemblance to the first land-dwelling vertebrates. By studying the salama
 
 
 https://www.scientificamerican.com/gallery/salamander-robot/
+
+
+Scientists have used a nearly 300-million-year old fossil skeleton and preserved ancient footprints to create a moving robot model of prehistoric life.
+
