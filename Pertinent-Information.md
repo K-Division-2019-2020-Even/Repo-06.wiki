@@ -8,3 +8,6 @@ _Lizards, snakes, spiders which live in arid sandy areas protect themselves from
 ### 2.  What are the existing solutions to the problem?
 Scientists have fashioned a walking, swimming, slithering robot that mimics a salamander, the amphibian thought to bear
 close resemblance to the first land-dwelling vertebrates. By studying the salamander-bot's movements, researchers may learn more about how animals evolved walking abilities during their transition from water to land.
+
+
+
