@@ -10,4 +10,4 @@ Scientists have fashioned a walking, swimming, slithering robot that mimics a sa
 close resemblance to the first land-dwelling vertebrates. By studying the salamander-bot's movements, researchers may learn more about how animals evolved walking abilities during their transition from water to land.
 
 
-
+![](https://github.com/K-Division-2019-2020-Even/Repo-06/blob/master/image1.png)
