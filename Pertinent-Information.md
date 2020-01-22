@@ -6,7 +6,7 @@ _Lizards, snakes, spiders which live in arid sandy areas protect themselves from
 ##  Introduction:-
 ### 1.  What kind of information sources are to be searched?
 ### 2.  What are the existing solutions to the problem?
-**Salamander Robot**
+### **Salamander Robot**
 
 Scientists have fashioned a walking, swimming, slithering robot that mimics a salamander, the amphibian thought to bear
 close resemblance to the first land-dwelling vertebrates. By studying the salamander-bot's movements, researchers may learn more about how animals evolved walking abilities during their transition from water to land.
@@ -17,6 +17,8 @@ close resemblance to the first land-dwelling vertebrates. By studying the salama
 
 https://www.scientificamerican.com/gallery/salamander-robot/
 
+
+### **OroBOT**
 
 Scientists have used a nearly 300-million-year old fossil skeleton and preserved ancient footprints to create a moving robot model of prehistoric life.
 
