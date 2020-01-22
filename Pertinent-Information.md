@@ -55,7 +55,17 @@ IR sensor consists of an IR LED and an IR Photodiode; together they are called a
 ### Direct Current (DC) motor
 Direct Current (DC) motor is a rotating electrical device that converts direct current, of electrical energy, into mechanical energy. An Inductor (coil) inside the DC motor produces a magnetic field that creates rotary motion as DC voltage is applied to its terminal. Inside the motor is an iron shaft, wrapped in a coil of wire. This shaft contains two fixed, North and South, magnets on both sides which causes both a repulsive and attractive force, in turn, producing torque. ISL Products designs and manufactures both brushed DC motors and brushless DC motors.  
 
+### 5.  Make sure that the information you collect are recent enough.
 
+|Sl.no|Components/parts used|Mechanism /principle identified|Links|
+|-----|---------------------|-------------------------------|-----|
+||Electronics/Mechanical|||		
+|1|Arduino mega|Arduino is an open source microcontroller which can be programmed|www.forum.arduino.cc|
+|2|DC motor|electrical machine which converts electrical energy into mechanical energy Chassis|www.electronicstutorials.com|
+|3|Servo motor|A servo motor is a actuator that allows for precise control of angular or linear position, velocity and acceleration|www.freetronics.com|
+|4|Stepper motors|Motors with a special arrangement of coils that allows you to turn a fraction of a degree by sending a pulses to the motor.|www.freetronics.com|
+|5|Stepper motor driver ULN2003|to drive high current loads using digital logic circuits like arduino	|www.theengineeringprojects.com|
+|6|Circuit Board|Base plate insulating material separated from the conductive copper foil surface layer.|	www.techopedia.com|
 
 
 
