@@ -26,3 +26,20 @@ Scientists have used a nearly 300-million-year old fossil skeleton and preserved
 
 https://www.firstpost.com/tech/science/robot-recreates-the-walk-of-a-290-mn-year-old-creature-that-lived-before-dinosaurs-5912791.html
 
+
+
+1.	https://www.instructables.com/id/Critter-3D-Printed-Crawling-Arduino-Robot/ 
+2.	https://www.clementoni.com/en/61778-walking-bot/
+3.	https://science.howstuffworks.com/robot2.htm
+4.	https://www.youtube.com/watch?v=TFkUan5Uujs
+5.	https://medium.com/@ReachRobotics/biomimicry-in-robot-design-natures-perfect-answer-976814a43aad
+6.	https://create.arduino.cc/projecthub/projects/tags/animals
+7.	https://www.wired.com/2008/03/how-to-make-a-r/
+8.	https://www.geeky-gadgets.com/diy-crawling-robot-project-16-11-2018/
+9.	https://www.instructables.com/id/STEGObot-Stegosaurus-Robot/
+10.	https://www.hackster.io/nategri/nematoduino-99f2a6
+11.	https://phys.org/news/2018-06-robot-mimics-animalsand-youd.html
+12.	http://chaoticvoltage.blogspot.com/2016/12/walter-arduino-insect-robot.html
+13.	https://www.youtube.com/watch?v=k_vKkxIKO00
+14.	https://www.youtube.com/watch?v=bmoGfBe63ZA
+
