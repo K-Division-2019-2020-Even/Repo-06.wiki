@@ -67,5 +67,37 @@ Direct Current (DC) motor is a rotating electrical device that converts direct c
 |5|Stepper motor driver ULN2003|to drive high current loads using digital logic circuits like arduino	|www.theengineeringprojects.com|
 |6|Circuit Board|Base plate insulating material separated from the conductive copper foil surface layer.|	www.techopedia.com|
 
+### 6.What direct solutions are available for the need statements given for you? List all those solutions with images and brief description with proper citation.
+
+### Scorpion Hexapod
+The robotic scorpion was designed to be as reproducible, modular and adaptable as possible, being produced strictly using digital production techniques and off-the-shelf parts. These production techniques ensure that the robot and all its components become easy to reproduce and adapt, making it possible for everybody to build their own hexapod robot or optimize the robot in future work.
+
+https://www.deviceplus.com/inspire/nature-inspired-6-legged-hexapod-robots/
+
+
+
+### 7.Observe in local market, online market, and various labs of the college and in and around your locality to find out relevant hints and ideas which can be helpful for your project. List out at least 5 such observations, for each observation give a brief description with images.
+
+### Remote controlled car
+A remote control vehicle is defined as any vehicle that is teleoperated by a means that does not restrict its motion with an origin external to the device. This is often a radio control device, cable between control and vehicle, or an infrared controller.
+
+### simple walking bot
+Generally, a robot which can traverse with the help of legs or limbs is called a walking robot. ... A bipedal robot is one in which terrestrial locomotion takes place with the help of two legs or limbs. A typical example would be Agility Robotics' Cassie.
+
+### Remote controlled helicopter
+A helicopter pilot manipulates the helicopter flight controls to achieve and maintain controlled aerodynamic flight. Changes to the aircraft flight control system transmit mechanically to the rotor, producing aerodynamic effects on the rotor blades that make the helicopter move in a deliberate way. 
+
+### Lawn mover
+A lawn mower (also named as mower, grass cutter or lawnmower) is a machine utilizing one or more revolving blades to cut a grass surface to an even height.
+
+### Crawling bot.
+This robot has four legs and can move forward, backward, turn left and right. It uses an ultrasonic sensor to detect obstacles and always try to walk in the direction with the most space. It is equipped with a LCD display to print debug information. The following pictures show the crawler robot.
+
+### 8.Calculate cost estimation for the existing solution.
+
+
+
+
+
 
 
