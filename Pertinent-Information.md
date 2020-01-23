@@ -5,6 +5,15 @@ _Lizards, snakes, spiders which live in arid sandy areas protect themselves from
 
 ##  Introduction:-
 ### 1.  What kind of information sources are to be searched?
+*  DIY projects.
+
+*  What all components & sub-components are needed for your project.
+
+*  Direct solutions available for the need statements given.
+
+*  Cost estimation for the existing solution.
+
+
 ### 2.  What are the existing solutions to the problem?
 ### **Salamander Robot**
 
@@ -115,7 +124,7 @@ This robot has four legs and can move forward, backward, turn left and right. It
 |1|Arduino & USB|768|
 |2|Stepper motor|236|
 |3|Servo motor|200|
-|4|Motor driver|159|
+|4|Motor driver|159|````
 |5|Other components|850|
 ||Total|2213||	
 
