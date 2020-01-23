@@ -34,6 +34,15 @@ Scientists have used a nearly 300-million-year old fossil skeleton and preserved
 
 https://www.firstpost.com/tech/science/robot-recreates-the-walk-of-a-290-mn-year-old-creature-that-lived-before-dinosaurs-5912791.html
 
+### **Pleurobot**
+
+We present the new salamander-like robot Pleurobot. Contrary to our previous bio-inspired approaches, in this new approach we make use of the recent advances in cineradiography to benefit from the advantages that a biomimetic design can offer.
+
+![](https://www.epfl.ch/labs/biorob/wp-content/uploads/2019/02/120.cover-source.jpg)
+
+https://www.epfl.ch/labs/biorob/research/amphibious/pleurobot/
+
+
 ### 3.  Have you gone through any DIY projects?
 No.
 −	Refer to below portals/websites 
