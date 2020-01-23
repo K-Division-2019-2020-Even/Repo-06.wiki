@@ -1,3 +1,11 @@
+###  Problem Definition
+Design a semi-automatic robot which starts moving forward as soon as it comes across an obstacle . The robot should primarily move forward, but when it senses an obstacle or a button pressed on the remote, the robot should start dwelling into the sand. The dwelling as well as the forward motion should cease when the distance is more than a safe distance (10cm). The type of creature that the robot represents is of the maker's choice and its dimensions should be, length of 50 cm, weight of less than 2kg. The robot should travel at least a distance of 15cm and function for a minimum period of 3 hours, of battery backup.
+
+
+
+***
+
+
 <table>
 <tr>
 <td>Questions</td>
@@ -72,7 +80,5 @@
 </tr>
 </table>
 
-###  Problem Definition
-Design a semi-automatic robot which starts moving forward as soon as it comes across an obstacle . The robot should primarily move forward, but when it senses an obstacle or a button pressed on the remote, the robot should start dwelling into the sand. The dwelling as well as the forward motion should cease when the distance is more than a safe distance (10cm). The type of creature that the robot represents is of the maker's choice and its dimensions should be, length of 50 cm, weight of less than 2kg. The robot should travel at least a distance of 15cm and function for a minimum period of 3 hours, of battery backup.
 
 
