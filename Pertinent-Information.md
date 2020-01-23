@@ -3,7 +3,6 @@
 ##  Need Statement:
 _Lizards, snakes, spiders which live in arid sandy areas protect themselves from predators by digging themselves in in sand. A insects and reptile museum owner wishes to mimic this action through a robot._
 
-##  Introduction:-
 ### 1.  What kind of information sources are to be searched?
 *  DIY projects.
 
