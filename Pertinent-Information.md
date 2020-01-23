@@ -35,6 +35,7 @@ Scientists have used a nearly 300-million-year old fossil skeleton and preserved
 https://www.firstpost.com/tech/science/robot-recreates-the-walk-of-a-290-mn-year-old-creature-that-lived-before-dinosaurs-5912791.html
 
 ### 3.  Have you gone through any DIY projects?
+No.
 −	Refer to below portals/websites 
 
 1.	https://www.instructables.com/id/Critter-3D-Printed-Crawling-Arduino-Robot/ 
