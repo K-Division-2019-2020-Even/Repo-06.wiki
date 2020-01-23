@@ -85,18 +85,29 @@ https://www.deviceplus.com/inspire/nature-inspired-6-legged-hexapod-robots/
 
 ### Remote controlled car
 A remote control vehicle is defined as any vehicle that is teleoperated by a means that does not restrict its motion with an origin external to the device. This is often a radio control device, cable between control and vehicle, or an infrared controller.
+![](https://github.com/K-Division-2019-2020-Even/Repo-06/blob/master/image4.png)
 
 ### simple walking bot
 Generally, a robot which can traverse with the help of legs or limbs is called a walking robot. ... A bipedal robot is one in which terrestrial locomotion takes place with the help of two legs or limbs. A typical example would be Agility Robotics' Cassie.
+![](https://github.com/K-Division-2019-2020-Even/Repo-06/blob/master/image5.png)
 
 ### Remote controlled helicopter
 A helicopter pilot manipulates the helicopter flight controls to achieve and maintain controlled aerodynamic flight. Changes to the aircraft flight control system transmit mechanically to the rotor, producing aerodynamic effects on the rotor blades that make the helicopter move in a deliberate way. 
 
+
+![](https://github.com/K-Division-2019-2020-Even/Repo-06/blob/master/image6.png)
+
 ### Lawn mover
 A lawn mower (also named as mower, grass cutter or lawnmower) is a machine utilizing one or more revolving blades to cut a grass surface to an even height.
 
+
+![](https://github.com/K-Division-2019-2020-Even/Repo-06/blob/master/image7.png)
+
 ### Crawling bot.
 This robot has four legs and can move forward, backward, turn left and right. It uses an ultrasonic sensor to detect obstacles and always try to walk in the direction with the most space. It is equipped with a LCD display to print debug information. The following pictures show the crawler robot.
+
+
+![](https://github.com/K-Division-2019-2020-Even/Repo-06/blob/master/image8.png)
 
 ### 8.Calculate cost estimation for the existing solution.
 
