@@ -110,6 +110,15 @@ This robot has four legs and can move forward, backward, turn left and right. It
 ![](https://github.com/K-Division-2019-2020-Even/Repo-06/blob/master/image8.png)
 
 ### 8.Calculate cost estimation for the existing solution.
+|Sl.no.|Parts|Cost|
+|------|-----|----|
+|1|Arduino & USB|768|
+|2|Stepper motor|236|
+|3|Servo motor|200|
+|4|Motor driver|159|
+|5|Other components|850|
+||Total|2213||	
+
 
 
 
