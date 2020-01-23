@@ -72,6 +72,11 @@ Direct Current (DC) motor is a rotating electrical device that converts direct c
 ### Scorpion Hexapod
 The robotic scorpion was designed to be as reproducible, modular and adaptable as possible, being produced strictly using digital production techniques and off-the-shelf parts. These production techniques ensure that the robot and all its components become easy to reproduce and adapt, making it possible for everybody to build their own hexapod robot or optimize the robot in future work.
 
+
+![](https://github.com/K-Division-2019-2020-Even/Repo-06/blob/master/image3.png)
+
+
+
 https://www.deviceplus.com/inspire/nature-inspired-6-legged-hexapod-robots/
 
 
