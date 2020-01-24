@@ -23,7 +23,7 @@ close resemblance to the first land-dwelling vertebrates. By studying the salama
 ![](https://github.com/K-Division-2019-2020-Even/Repo-06/blob/master/image1.png)
  Salamander Robot
 
-https://www.scientificamerican.com/gallery/salamander-robot/
+Follow this link for more information- https://www.scientificamerican.com/gallery/salamander-robot/
 
 
 ### **OroBOT**
@@ -32,7 +32,7 @@ Scientists have used a nearly 300-million-year old fossil skeleton and preserved
 
 ![](https://github.com/K-Division-2019-2020-Even/Repo-06/blob/master/image2.png)
 
-https://www.firstpost.com/tech/science/robot-recreates-the-walk-of-a-290-mn-year-old-creature-that-lived-before-dinosaurs-5912791.html
+Follow this link for more information- https://www.firstpost.com/tech/science/robot-recreates-the-walk-of-a-290-mn-year-old-creature-that-lived-before-dinosaurs-5912791.html
 
 ### **Pleurobot**
 
@@ -40,7 +40,8 @@ We present the new salamander-like robot Pleurobot. Contrary to our previous bio
 
 ![](https://www.epfl.ch/labs/biorob/wp-content/uploads/2019/02/120.cover-source.jpg)
 
-https://www.epfl.ch/labs/biorob/research/amphibious/pleurobot/
+Follow this link for more information- https://www.epfl.ch/labs/biorob/research/amphibious/pleurobot/
+Follow this link for more informatiom.
 
 
 ### 3.  Have you gone through any DIY projects?
@@ -95,7 +96,7 @@ The robotic scorpion was designed to be as reproducible, modular and adaptable a
 
 
 
-https://www.deviceplus.com/inspire/nature-inspired-6-legged-hexapod-robots/
+Follow this link for more information0- https://www.deviceplus.com/inspire/nature-inspired-6-legged-hexapod-robots/
 
 
 
