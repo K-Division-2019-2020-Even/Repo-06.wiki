@@ -47,7 +47,7 @@ Follow this link for more information- https://www.epfl.ch/labs/biorob/research/
 A robot that moves like a lizard can 'swim' through sand.
 
 
-
+![](https://github.com/K-Division-2019-2020-Even/Repo-06/blob/master/image9%20(2).png)
 
 
 Follow this link for more information- https://www.newscientist.com/article/mg20627665-500-lizard-like-robot-can-swim-through-sand/
