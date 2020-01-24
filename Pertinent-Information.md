@@ -41,8 +41,16 @@ We present the new salamander-like robot Pleurobot. Contrary to our previous bio
 ![](https://www.epfl.ch/labs/biorob/wp-content/uploads/2019/02/120.cover-source.jpg)
 
 Follow this link for more information- https://www.epfl.ch/labs/biorob/research/amphibious/pleurobot/
-Follow this link for more informatiom.
 
+
+### **Sand swimming robot**
+A robot that moves like a lizard can 'swim' through sand.
+
+
+
+
+
+Follow this link for more information- https://www.newscientist.com/article/mg20627665-500-lizard-like-robot-can-swim-through-sand/
 
 ### 3.  Have you gone through any DIY projects?
 No.
