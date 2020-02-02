@@ -49,7 +49,7 @@ _Lizards, snakes, spiders which live in arid sandy areas protect themselves from
 </tr>
 <tr>
 <td>8) What should trigger land dwelling? </td>
-<td>The robot should firstly sense the button pressed on the remote or the obstacle in its path.</td>
+<td>The robot should firstly sense the obstacle in its path.</td>
 <td>Function.</td>
 </tr>
 <tr>
@@ -58,19 +58,19 @@ _Lizards, snakes, spiders which live in arid sandy areas protect themselves from
 <td>Constraint.</td>
 </tr>
 <tr>
-<td>10) Should the machine be user friendly?</td>
+<td>10) Should the machine be Portable?</td>
+<td>Yes, it should be portable.</td>
+<td>Objective.</td>
+</tr>
+<tr>
+<td>11) Should the machine be user friendly?</td>
 <td>Yes, it should be user friendly.</td>
 <td>Objective.</td>
 </tr>
 <tr>
-<td>11) What are the other features that you would like for the machine to have?</td>
+<td>12) What are the other features that you would like for the machine to have?</td>
 <td>An LED on it to indicate danger, and hence indicate dwelling.</td>
 <td>Function.</td>
-</tr>
-<tr>
-<td>12) Would you like the device battery to be rechargeable?</td>
-<td>Yes, I would like a rechargeable battery.</td>
-<td>Objective.</td>
 </tr>
 <tr>
 <td>13) Is a little heating up of the machine acceptable?</td>
@@ -93,8 +93,10 @@ _Lizards, snakes, spiders which live in arid sandy areas protect themselves from
 |1.|Semi-automated|
 |2.|Creature that the robot represents is of the maker's choice.|
 |3.|Must be user friendly.|
+|4.|Must be easily portable.|
+|5.|Safe to use.|
 
-Problem Definition version 1.1: design a land-dwelling bot that is semi-automated,user-friendly and should resemble the creature of makers choice.
+Problem Definition version 1.1: Design a land-dwelling bot that is semi-automated,user-friendly,portable,safe to use and  represent a creature.
 
 ## 1.4 Identifying Constraints
 |Serial No.|Constraint|
@@ -106,7 +108,7 @@ Problem Definition version 1.1: design a land-dwelling bot that is semi-automate
 |5.|The robot should function for a minimum of three hours.|
 
 
-Problem Definition version 1.2: Design a land-dwelling bot that is semi-automated,user-friendly and should resemble the creature of makers choice. The machine should neither weigh more than 2 kgs, nor be more than 50 cm in length. The total cost required to make the said bot must not exceed ₹3000 and the robot should travel approximately 20 cm. 
+Problem Definition version 1.2: Design a land-dwelling bot that is semi-automated,user-friendly portable,safe to use and  represent a creature. The machine should neither weigh more than 2 kgs, nor be more than 50 cm in length. The total cost required to make the said bot must not exceed ₹3000 and the robot should travel approximately 20 cm. The robot should function for a minimum of three hours.
 
 ## 1.5 Identifying Functions
 |Serial No.|Function|
@@ -114,7 +116,8 @@ Problem Definition version 1.2: Design a land-dwelling bot that is semi-automate
 |1.|Primarily move forward.|
 |2.|Dig into the sand and try to cover itself by digging the sand|
 |3.|Sense the obstacle in its path.| 
+|4.|An LED on it to indicate danger, and hence indicate dwelling|
 
 Problem Definition version 1.3: 
-Design a land-dwelling bot that is semi-automated,user-friendly and should resemble the creature of makers choice. The machine should neither weigh more than 2 kgs, nor be more than 50 cm in length. The total cost required to make the said bot must not exceed ₹3000 and the robot should travel approximately 20 cm.The robot should primarily start moving forward and should dig into the sand and try to cover itself by digging the sand.The robot should sense the obstacle in its path.
+Design a land-dwelling bot that is semi-automated,user-friendly portable,safe to use and  represent a creature. The machine should neither weigh more than 2 kgs, nor be more than 50 cm in length. The total cost required to make the said bot must not exceed ₹3000 and the robot should travel approximately 20 cm. The robot should function for a minimum of three hours.The robot should primarily forward and should dig into the sand and try to cover itself by digging the sand.The robot should sense the obstacle in its path.An LED on it to indicate danger, and hence indicate dwelling.
 
