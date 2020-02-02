@@ -91,7 +91,7 @@ _Lizards, snakes, spiders which live in arid sandy areas protect themselves from
 |Serial No.|Objective|
 |----------|---------|
 |1.|Semi-automated|
-|2.|Creature that the robot represents is of the maker's choice.|
+|2.|Robot should represent a creature.|
 |3.|Must be user friendly.|
 |4.|Must be easily portable.|
 |5.|Safe to use.|
