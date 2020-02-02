@@ -3,8 +3,29 @@
  
 |Serial No.|Function|
 |----------|--------|
-|1.|Primarily move forward.|
-|2.|Dig into the sand and try to cover itself by digging the sand|
+|1.|Movement|
+|2.|Digging sand|
+|3.|
 |3.|Sense the obstacle in its path.| 
 |4.|An LED on it to indicate danger, and hence indicate dwelling|
+
+
+## 2.2 Function tree
+
+## 2.3 Function clustering
+## 2.3.1 Sub systems identified
+## 2.4 Establishing Means-Morphological chart
+## 2.5 Concept Generation
+### 2.5.1 Concept-1
+### 2.5.2 Concept-2
+### 2.5.3 Concept-3
+### 2.5.4 Concept-4
+## 2.6 Concept selection
+### 2.6.1 Weightage to Objective
+### 2.6.2 Pugh Chart
+|Objective|Concept-1|Concept-2|Concept-3|Concept-4|
+|---------|---------|---------|---------|---------|
+|Semi-automatic|
+
+
 
