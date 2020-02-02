@@ -92,8 +92,9 @@ _Lizards, snakes, spiders which live in arid sandy areas protect themselves from
 |----------|---------|
 |1.|Semi-automated|
 |2.|Creature that the robot represents is of the maker's choice.|
+|3.|Must be user friendly.|
 
-Problem Definition version 1.1: design a land-dwelling bot that is semi-automated and should resemble the creature of makers choice.
+Problem Definition version 1.1: design a land-dwelling bot that is semi-automated,user-friendly and should resemble the creature of makers choice.
 
 ## 1.4 Identifying Constraints
 |Serial No.|Constraint|
@@ -104,7 +105,7 @@ Problem Definition version 1.1: design a land-dwelling bot that is semi-automate
 |4.|The robot should travel approximately 20 cm|
 
 
-Problem Definition version 1.2: Design a land-dwelling bot that is semi-automated,and should resemble the creature of makers choice. The machine should neither weigh more than 2 kgs, nor be more than 50 cm in length. The total cost required to make the said bot must not exceed ₹3000 and the robot should travel approximately 20 cm. 
+Problem Definition version 1.2: Design a land-dwelling bot that is semi-automated,user-friendly and should resemble the creature of makers choice. The machine should neither weigh more than 2 kgs, nor be more than 50 cm in length. The total cost required to make the said bot must not exceed ₹3000 and the robot should travel approximately 20 cm. 
 
 ## 1.5 Identifying Functions
 |Serial No.|Function|
@@ -114,5 +115,5 @@ Problem Definition version 1.2: Design a land-dwelling bot that is semi-automate
 |3.|Sense the obstacle in its path.| 
 
 Problem Definition version 1.3: 
-Design a land-dwelling bot that is semi-automated,and should resemble the creature of makers choice. The machine should neither weigh more than 2 kgs, nor be more than 50 cm in length. The total cost required to make the said bot must not exceed ₹3000 and the robot should travel approximately 20 cm.The robot should primarily start moving forward and should dig into the sand and try to cover itself by digging the sand.The robot should sense the obstacle in its path.
+Design a land-dwelling bot that is semi-automated,user-friendly and should resemble the creature of makers choice. The machine should neither weigh more than 2 kgs, nor be more than 50 cm in length. The total cost required to make the said bot must not exceed ₹3000 and the robot should travel approximately 20 cm.The robot should primarily start moving forward and should dig into the sand and try to cover itself by digging the sand.The robot should sense the obstacle in its path.
 
