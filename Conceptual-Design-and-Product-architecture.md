@@ -35,10 +35,54 @@
 ### 2.5.4 Concept-4
 ## 2.6 Concept selection
 ### 2.6.1 Weightage to Objective
+|Objective|Weightage|
+|---------|---------|
+|Semi-automatic||
+|User-Friendly||
+|Safety||
+|Portability||
+|Cost||
 ### 2.6.2 Pugh Chart
 |Objective|Concept-1|Concept-2|Concept-3|Concept-4|
 |---------|---------|---------|---------|---------|
-|Semi-automatic|
+|Semi-automatic| | | | |
+|User-Friendly|||||
+|Safety|||||
+|Portability|||||
+|Cost|||||
+|+score|||||
+|-score|||||
+|Total|||||
+
+### 2.6.3 Justification
+|Concepts|Objectives|Score Given|Justification|
+|--------|----------|-----------|-------------|
+|Concept-1||||
+||Semi-automatic|||
+||User-Friendly|||
+||Safety|||
+||Portability|||
+||Cost|||
+|Concept-2||||
+||Semi-automatic|||
+||User-Friendly|||
+||Safety|||
+||Portability|||
+||Cost|||
+|Concept-3||||
+||Semi-automatic|||
+||User-Friendly|||
+||Safety|||
+||Portability|||
+||Cost|||
+|Concept-4||||
+||Semi-automatic|||
+||User-Friendly|||
+||Safety|||
+||Portability|||
+||Cost|||
+
+### 2.6.4 Selected Design
 
 
 
