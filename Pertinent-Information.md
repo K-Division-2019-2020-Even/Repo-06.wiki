@@ -53,7 +53,6 @@ A robot that moves like a lizard can 'swim' through sand.
 Follow this link for more information- https://www.newscientist.com/article/mg20627665-500-lizard-like-robot-can-swim-through-sand/
 
 ### 3.  Have you gone through any DIY projects?
-No.
 −	Refer to below portals/websites 
 
 1.	https://www.instructables.com/id/Critter-3D-Printed-Crawling-Arduino-Robot/ 
