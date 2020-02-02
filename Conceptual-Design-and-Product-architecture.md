@@ -17,6 +17,7 @@
 
 ## 2.3 Function clustering
 
+![](https://github.com/K-Division-2019-2020-Even/Repo-06/blob/master/Screenshot%20(6).png)
 
 ## 2.3.1 Sub systems identified
 ## 2.4 Establishing Means-Morphological chart
