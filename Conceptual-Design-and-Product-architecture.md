@@ -4,8 +4,8 @@
 |Serial No.|Function|
 |----------|--------|
 |1.|Provision to switch on/off|
-|2.|Converting electrical energy to mechanical eneergy|
-|3.|Movement|
+|2.|Converting electrical energy to mechanical energy|
+|3.|Moving forward|
 |4.|Sense the obstacle in its path|
 |5.|An LED on it to indicate danger, and hence indicate dwelling|
 |6.|Provision to collect sand|
