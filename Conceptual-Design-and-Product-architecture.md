@@ -8,7 +8,9 @@
 |3.|Moving forward|
 |4.|Sense the obstacle in its path|
 |5.|An LED on it to indicate danger, and hence indicate dwelling|
-|6.|Provision to collect sand|
+|6.|Digging sand|
+|7.|Provision to collect sand|
+|8.|Pour sand on itself|
 
 
 ## 2.2 Function tree
@@ -20,6 +22,11 @@
 ![](https://github.com/K-Division-2019-2020-Even/Repo-06/blob/master/Screenshot%20(6).png)
 
 ## 2.3.1 Sub systems identified
+1. Locomotion Unit
+2. Sensing Unit
+3. Indication Unit
+4. Dwelling Unit
+
 ## 2.4 Establishing Means-Morphological chart
 ## 2.5 Concept Generation
 ### 2.5.1 Concept-1
