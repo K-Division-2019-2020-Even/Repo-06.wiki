@@ -8,11 +8,7 @@
 |3.|Moving forward|
 |4.|Sense the obstacle in its path|
 |5.|An LED on it to indicate danger, and hence indicate dwelling|
-|6.|Digging sand|
-|7.|Provision to collect sand|
-|8.|Pour sand on itself|
-
-
+|6.|Dwelling in sand|
 ## 2.2 Function tree
 
 ![](https://github.com/K-Division-2019-2020-Even/Repo-06/blob/master/Screenshot%20(10).png)
