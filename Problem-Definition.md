@@ -103,6 +103,7 @@ Problem Definition version 1.1: design a land-dwelling bot that is semi-automate
 |2.|Weigh less than 2 kilograms|
 |3.|Shouldn't be more than 50 centimeters in length|
 |4.|The robot should travel approximately 20 cm|
+|5.|The robot should function for a minimum of three hours.|
 
 
 Problem Definition version 1.2: Design a land-dwelling bot that is semi-automated,user-friendly and should resemble the creature of makers choice. The machine should neither weigh more than 2 kgs, nor be more than 50 cm in length. The total cost required to make the said bot must not exceed ₹3000 and the robot should travel approximately 20 cm. 
