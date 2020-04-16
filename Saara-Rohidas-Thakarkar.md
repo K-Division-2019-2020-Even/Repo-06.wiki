@@ -1,8 +1,9 @@
-
+# Responsibilities
 ### 1.Interface performance specification
 ### 2.Circuit design of subsystem 3(Indication Unit)
-### 3.Simulation of subsystem 3(Indication Unit)
+### 3.Simulation for subsystem 3(Indication Unit)
 
+# 1.Interface performance specification
 The Land dwelling bot essentially has 3 main units.
 
 1.The Sensing Unit.
@@ -28,7 +29,7 @@ rotating.
 
 Indication Unit
 
-The input 'X'obtained from the Bluetooth receiver module is further catagorised in such a manner that when it is feeded with an input '1' (i.e when 'X'==1) the LED switches ON further leading to the motion of the dc motors.With the beginning of the motion of the machine the dwelling starts.
+The input 'X'obtained from the Bluetooth receiver module is further categorised in such a manner that when it is feeded with an input '1' (i.e when 'X'==1) the LED switches ON further leading to the motion of the dc motors.With the beginning of the motion of the machine the dwelling starts.
 
 Motion Unit
 
@@ -36,7 +37,7 @@ With the beginning of the motion dwelling into sand begins.The dwelling is follo
 the motion is stopped.
 
 
-### 2.Circuit design of subsystem 3(Indication Unit)
+# 2.Circuit design of subsystem 3(Indication Unit)
 ![](https://github.com/K-Division-2019-2020-Even/Repo-06/blob/master/WhatsApp%20Image%202020-04-16%20at%2010.28.48%20AM.jpeg)
 
-### 3.Simulation of Subsystem 3(Indication Unit)
+# 3.Simulation of Subsystem 3(Indication Unit)
