@@ -11,8 +11,8 @@
 
 #include<SoftwareSerial.h><br>
 int relay1 = 8; //relay-1 is connected to pin 8 so declaring a variable rela-1 and assigning the pin number 8 to it<br>
-int relay2 = 9;//relay-2 is connected to pin 9 so declaring a variable rela-1 and assigning the pin number 9 to it<br>
-int relay3 = 10;//relay-3 is connected to pin 10 so declaring a variable rela-1 and assigning the pin number 10 to it<br>
+int relay2 = 6;//relay-2 is connected to pin 9 so declaring a variable rela-1 and assigning the pin number 9 to it<br>
+int relay3 = 4;//relay-3 is connected to pin 10 so declaring a variable rela-1 and assigning the pin number 10 to it<br>
 char a;<br>
 
 void setup() <br>{<br>
@@ -52,8 +52,8 @@ void loop() {<br>
 int IR = 12; //ir sensor is connected to pin 12 so declaring a variable IR and assigning the pin number 12 to it<br>
 int led = 7; //led is connected to pin 7 so declaring a variable led and assigning the pin number 7 to it<br>
 int relay1 = 8; //relay-1 is connected to pin 8 so declaring a variable rela-1 and assigning the pin number 8 to it<br>
-int relay2 = 9;//relay-2 is connected to pin 9 so declaring a variable rela-1 and assigning the pin number 9 to it<br>
-int relay3 = 10;//relay-3 is connected to pin 10 so declaring a variable rela-1 and assigning the pin number 10 to it<br>
+int relay2 = 6;//relay-2 is connected to pin 9 so declaring a variable rela-1 and assigning the pin number 9 to it<br>
+int relay3 = 4;//relay-3 is connected to pin 10 so declaring a variable rela-1 and assigning the pin number 10 to it<br>
 char a;<br>
 int x;<br>
 
