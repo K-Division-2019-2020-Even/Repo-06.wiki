@@ -6,7 +6,7 @@ void setup() {
 <br>
 Serial.begin(9600);//Assigning baud rate.
 <br>
-pinMode(13,OUTPUT);//
+pinMode(13,OUTPUT);
 <br>
 }
 <br>
