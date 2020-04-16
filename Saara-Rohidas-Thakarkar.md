@@ -20,6 +20,6 @@ starts dwelling into the sand (i.e dwelling of the c shaped wheels into the sand
 If the sensing unit(IR sensor) senses or detects the obstacle in its path and it turns out to be true,the motion of the machine is stopped.The IR sensor senses the obstacle within a radius of 20 cm.If it detects an obstacle it sends a '0'.In case if it is false it proceeds as in no obstacle is encountered by it.The motion unit stops the motion of the motors when the IR sensors send an input of '0' or when the Bluetooth signal for stop is being sent.
 
 ### 2.Circuit design of subsystem 3(Indication Unit)
-
+![](https://github.com/K-Division-2019-2020-Even/Repo-06/blob/master/WhatsApp%20Image%202020-04-16%20at%2010.28.48%20AM.jpeg)
 
 ### 3.Simulation of Subsystem 3(Indication Unit)
