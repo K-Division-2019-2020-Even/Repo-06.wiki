@@ -1,4 +1,25 @@
 # Responsibilities:
 ### 1.Interface performance specification
+
+The Land dwelling bot essentially has 3 main units.
+
+1.The Sensing Unit.
+
+2.The Indication Unit.
+
+3.The Motion Unit.
+
+These 3 units carry out the basic functions i.e receiving the signal from the Bluetooth Module,rotating the limbs
+,sensing the obstacle,stopping the motion and indicating when the machine is switched on.
+
+When the Bluetooth Module receives the signal from the (i.e the sensing unit),if the input obtained turns out to be true
+the flow proceeds whereas if it is turns out to be false the machine stops.
+In case it turns out to be true the indication unit basically sends the signal leading to switching on of the LED
+which in turn starts the motion of the machine (the motion unit).this is further carried out wherein the the bot 
+starts dwelling into the sand (i.e dwelling of the c shaped wheels into the sand).
+If the sensing unit(IR sensor) senses or detects the obstacle in its path and it turns out to be true,the motion of the machine is stopped.The IR sensor senses the obstacle within a radius of 20 cm.If it detects an obstacle it sends a '0'.In case if it is false it proceeds as in no obstacle is encountered by it.The motion unit stops the motion of the motors when the IR sensors send an input of '0' or when the Bluetooth signal for stop is being sent.
+
 ### 2.Circuit design of subsystem 3(Indication Unit)
+
+
 ### 3.Simulation of Subsystem 3(Indication Unit)
