@@ -4,9 +4,9 @@ void setup() {
 <br>
   // put your setup code here, to run once:
 <br>
-Serial.begin(9600);
+Serial.begin(9600);//Assigning baud rate.
 <br>
-pinMode(13,OUTPUT);
+pinMode(13,OUTPUT);//
 <br>
 }
 <br>
@@ -16,11 +16,11 @@ void loop() {
 <br>
 digitalWrite(13,HIGH);
 <br>
-delay(5000);
+delay(5000);//Delay for 5 seconds.
 <br>
 digitalWrite(13,LOW);
 <br>
-delay(5000);
+delay(5000);//Delay for 5 seconds.
 <br>
 }
 ### 2.Circuit design for entire system
