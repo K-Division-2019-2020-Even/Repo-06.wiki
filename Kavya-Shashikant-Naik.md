@@ -10,16 +10,16 @@
 # 2. Code for Subsystem 1(Motion Unit)
 
 #include<SoftwareSerial.h><br>
-int relay1 = 8; //relay-1 is connected to pin 8 so declaring a variable rela-1 and assigning the pin number 8 to it<br>
-int relay2 = 6;//relay-2 is connected to pin 9 so declaring a variable rela-1 and assigning the pin number 9 to it<br>
-int relay3 = 4;//relay-3 is connected to pin 10 so declaring a variable rela-1 and assigning the pin number 10 to it<br>
+int relay1 = 8; //relay-1 is connected to pin 8 so declaring a variable relay1 and assigning the pin number 8 to it<br>
+int relay2 = 6;//relay-2 is connected to pin 6 so declaring a variable relay2 and assigning the pin number 6 to it<br>
+int relay3 = 4;//relay-3 is connected to pin 4 so declaring a variable relay3 and assigning the pin number 4 to it<br>
 char a;<br>
 
 void setup() <br>{<br>
   Serial.begin(9600);<br>
-  pinMode(relay1,OUTPUT);//reading input from relay 1-connected to motors 1 and 2<br>
-  pinMode(relay2,OUTPUT);//reading input from relay 2-connected to motors 3 and 4<br>
-  pinMode(relay3,OUTPUT);//reading input from relay 3-connected to motors 5 and 6<br>
+  pinMode(relay1,OUTPUT);//giving output to relay 1-connected to motors 1 and 2<br>
+  pinMode(relay2,OUTPUT);//giving output to relay 2-connected to motors 3 and 4<br>
+  pinMode(relay3,OUTPUT);//giving output to relay 3-connected to motors 5 and 6<br>
    
 }<br>
 
@@ -51,19 +51,19 @@ void loop() {<br>
 #include<SoftwareSerial.h><br>
 int IR = 12; //ir sensor is connected to pin 12 so declaring a variable IR and assigning the pin number 12 to it<br>
 int led = 7; //led is connected to pin 7 so declaring a variable led and assigning the pin number 7 to it<br>
-int relay1 = 8; //relay-1 is connected to pin 8 so declaring a variable rela-1 and assigning the pin number 8 to it<br>
-int relay2 = 6;//relay-2 is connected to pin 9 so declaring a variable rela-1 and assigning the pin number 9 to it<br>
-int relay3 = 4;//relay-3 is connected to pin 10 so declaring a variable rela-1 and assigning the pin number 10 to it<br>
+int relay1 = 8; //relay-1 is connected to pin 8 so declaring a variable relay1 and assigning the pin number 8 to it<br>
+int relay2 = 6;//relay-2 is connected to pin 6 so declaring a variable relay2 and assigning the pin number 6 to it<br>
+int relay3 = 4;//relay-3 is connected to pin 4 so declaring a variable relay3 and assigning the pin number 4 to it<br>
 char a;<br>
 int x;<br>
 
 void setup() {<br>
   Serial.begin(9600);<br>
   pinMode(IR, INPUT);//reading input from ir sensor<br>
-  pinMode(led,OUTPUT);//reading input from led<br>
-  pinMode(relay1,OUTPUT);//reading input from relay 1-connected to motors 1 and 2<br>
-  pinMode(relay2,OUTPUT);//reading input from relay 2-connected to motors 3 and 4<br>
-  pinMode(relay3,OUTPUT);//reading input from relay 3-connected to motors 5 and 6<br>
+  pinMode(led,OUTPUT);//giving output to led<br>
+  pinMode(relay1,OUTPUT);//giving output to relay 1-connected to motors 1 and 2<br>
+  pinMode(relay2,OUTPUT);//giving output to relay 2-connected to motors 3 and 4<br>
+  pinMode(relay3,OUTPUT);//giving output to relay 3-connected to motors 5 and 6<br>
    
 }<br>
 void loop() {<br>
@@ -91,3 +91,4 @@ void loop() {<br>
  }<br>
 }<br>
 
+### 4. Simulation for Subsystem 1(Motion Unit)
