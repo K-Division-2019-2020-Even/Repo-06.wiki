@@ -1,5 +1,8 @@
 # Responsibilities:
 ### 1.Code for Subsystem 3(Indication Unit)
+### 2.Circuit design for entire system
+### 3.Simulation of entire system 
+1.
 void setup() {
   // put your setup code here, to run once:
 Serial.begin(9600);
@@ -14,5 +17,3 @@ delay(5000);
 digitalWrite(13,LOW);
 delay(5000);
 }
-### 2.Circuit design for entire system
-### 3.Simulation of entire system 
