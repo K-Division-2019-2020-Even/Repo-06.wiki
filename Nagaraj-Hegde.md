@@ -10,7 +10,7 @@ void setup() {
 }
 
 void loop() { <br>
-  int var=digitalRead(22); //Read the input and store it in the vairable var;<br>
+  int var=digitalRead(22); //Read the input from IR sensor and store it in the variable var;<br>
   Serial.println(var); //Print the variable var on the serial monitor;<br>
 }
 
