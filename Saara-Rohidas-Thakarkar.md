@@ -1,5 +1,7 @@
-# Responsibilities:
+
 ### 1.Interface performance specification
+### 2.Circuit design of subsystem 3(Indication Unit)
+### 3.Simulation of subsystem 3(Indication Unit)
 
 The Land dwelling bot essentially has 3 main units.
 
