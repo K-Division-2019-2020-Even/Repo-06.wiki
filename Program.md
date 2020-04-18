@@ -45,10 +45,22 @@ void loop() {<br>
 
 # Subsystem 2(Sensing Unit)
 ##  Circuit - Nagaraj Sadashiv Hegade
-
-
+![](https://github.com/K-Division-2019-2020-Even/Repo-06/raw/master/Screenshot%20from%202020-04-15%2013-10-54.png)
 
 ##  Arduino Program - Nagaraj Sadashiv Hegade
+
+void setup() {
+  <br>
+  Serial.begin(9600);<br>
+  pinMode(22,INPUT); //pinMode for whichever pin is being used for IR sensor<br>
+ 
+}
+
+void loop() { <br>
+  int var=digitalRead(22); //Read the input from IR sensor and store it in the variable var;<br>
+  Serial.println(var); //Print the variable var on the serial monitor;<br>
+}
+
 
 
 
